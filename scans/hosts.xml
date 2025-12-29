@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Sat Dec 27 19:16:29 2025 as: nmap -sn -oX scans/hosts.xml 127.0.0.1/32 -->
+<nmaprun scanner="nmap" args="nmap -sn -oX scans/hosts.xml 127.0.0.1/32" start="1766859389" startstr="Sat Dec 27 19:16:29 2025" version="7.98" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+</host>
+<runstats><finished time="1766859389" timestr="Sat Dec 27 19:16:29 2025" summary="Nmap done at Sat Dec 27 19:16:29 2025; 1 IP address (1 host up) scanned in 0.29 seconds" elapsed="0.29" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
